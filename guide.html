@@ -18,9 +18,8 @@
 <header class="entete" data-entete>
   <div class="entete__envelop">
     <a class="logo" href="index.html" aria-label="Tupilak, accueil"><svg viewBox="0 0 40 30" aria-hidden="true"><path d="M2 27 13 8l6 9.5L25 6l13 21"/><path class="logo__corde" d="M21.3 12.4 25 6l3.8 6.6"/><path d="M7.5 27 13 18"/></svg><span class="logo__texte"><span class="logo__nom">Tupilak</span><span class="logo__sous">Emmanuel Ratouis</span></span></a>
-    <nav aria-label="Menu principal"><ul class="menu" id="menu"><li><a href="guide.html" aria-current="page">Guide</a></li><li><a href="editions.html">Éditions</a></li><li><a href="escalade.html">Escalade</a></li><li><a href="https://boyernathan39000-max.github.io/maquette-les-meandres/" target="_blank" rel="noopener">Le refuge <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+    <nav aria-label="Menu principal"><ul class="menu" id="menu"><li><a href="guide.html" aria-current="page">Guide de haute montagne</a></li><li><a href="editions.html">Éditions Tupilak</a></li><li><a href="escalade.html">Topos escalade et ski</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
     <div class="entete__droite">
-      <span class="entete__tel">04 50 54 56 66</span>
       <a class="bouton entete__appel" href="contact.html">Me contacter</a>
     </div>
     <button class="entete__burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span></button>
@@ -43,21 +42,21 @@
 
 <section class="section" aria-labelledby="titre-presentation">
   <div class="conteneur">
-    <div class="presentation">
-      <div class="apparait">
+    <div class="facon">
+      <figure class="facon__photo apparait">
+        <img src="images/facon-guider.jpg" alt="Emmanuel Ratouis en escalade sur un bloc, un ami à la parade" width="1100" height="1270" loading="lazy" decoding="async">
+        <figcaption>Emmanuel Ratouis, en bloc</figcaption>
+      </figure>
+      <div class="facon__texte apparait">
         <p class="surtitre">Ma façon de guider</p>
-        <p class="grande-phrase">« Venu à la montagne par l'escalade et le ski extrême, mon ambition reste aujourd'hui de vous faire partager ma passion tout en vous transmettant le fruit de mon expérience. »</p>
-        <p class="signature">Emmanuel Ratouis</p>
-      </div>
-      <div class="apparait">
-        <h2 id="titre-presentation">Ce que je <em>vous propose</em></h2>
-        <p>Je collabore avec une équipe de professionnels de la montagne qui sauront vous faire découvrir les activités et les lieux les plus sauvages en préservant l'esprit d'aventure.</p>
-        <p>J'organise aussi des journées, des raids et des stages privés pour des groupes déjà formés : amis, comités d'entreprise, clubs, familles.</p>
-        <ul class="liste-points">
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Des petits groupes, de 1 à 8 personnes selon la sortie.</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Le matériel collectif et de sécurité fourni.</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Un programme adapté à la météo, à l'enneigement et au niveau du groupe.</span></li>
+        <h2 id="titre-presentation" class="grande-phrase">« Venu à la montagne par l'escalade et le ski extrême, mon ambition reste aujourd'hui de vous faire partager ma passion tout en vous transmettant <em>le fruit de mon expérience.</em> »</h2>
+        <p class="signature">Emmanuel Ratouis, guide depuis 1998</p>
+        <ul class="atouts">
+          <li><strong>1 à 8</strong><span>personnes par sortie, en petit groupe</span></li>
+          <li><strong>Fourni</strong><span>le matériel collectif et de sécurité</span></li>
+          <li><strong>Sur mesure</strong><span>selon la météo, la neige et votre niveau</span></li>
         </ul>
+        <p class="facon__plus">Journées, raids et stages privés pour les groupes déjà formés : amis, clubs, familles, comités d'entreprise.</p>
       </div>
     </div>
   </div>
@@ -65,275 +64,348 @@
 
 <section class="section section--pierre" id="sorties" aria-labelledby="titre-sorties">
   <div class="conteneur">
-    <div class="tete-section">
-      <div><p class="surtitre">Les sorties</p><h2 id="titre-sorties">Choisir <em>sa course</em></h2></div>
-      <p class="chapeau">Choisissez une famille, puis demandez la sortie qui vous tente. Les tarifs se donnent sur demande, selon la date et la taille du groupe.</p>
+    <div class="tete-section tete-section--seule">
+      <p class="surtitre">Les sorties</p><h2 id="titre-sorties">Choisir <em>sa course</em></h2>
     </div>
     <div class="onglets" role="tablist" aria-label="Familles de sorties"><button class="onglet" type="button" role="tab" id="onglet-alpinisme" aria-controls="sorties-alpinisme" aria-selected="true" tabindex="0">Alpinisme <span class="onglet__nombre">9</span></button><button class="onglet" type="button" role="tab" id="onglet-4000" aria-controls="sorties-4000" aria-selected="false" tabindex="-1">Sommets de 4 000 m <span class="onglet__nombre">9</span></button><button class="onglet" type="button" role="tab" id="onglet-ski" aria-controls="sorties-ski" aria-selected="false" tabindex="-1">Ski <span class="onglet__nombre">10</span></button><button class="onglet" type="button" role="tab" id="onglet-glace" aria-controls="sorties-glace" aria-selected="false" tabindex="-1">Glace <span class="onglet__nombre">2</span></button><button class="onglet" type="button" role="tab" id="onglet-escalade" aria-controls="sorties-escalade" aria-selected="false" tabindex="-1">Escalade <span class="onglet__nombre">8</span></button><button class="onglet" type="button" role="tab" id="onglet-canyon" aria-controls="sorties-canyon" aria-selected="false" tabindex="-1">Canyon et spéléo <span class="onglet__nombre">4</span></button><button class="onglet" type="button" role="tab" id="onglet-voyages" aria-controls="sorties-voyages" aria-selected="false" tabindex="-1">Voyages <span class="onglet__nombre">3</span></button></div>
-    <div class="panneau" role="tabpanel" id="sorties-alpinisme" aria-labelledby="onglet-alpinisme"><div class="panneau__photo"><img src="images/famille-alpinisme.jpg" alt="" width="900" height="1200" loading="lazy" decoding="async"><div><strong>Alpinisme</strong><span>9 sorties</span></div></div><div class="sorties"><article class="sortie">
+    <div class="panneau" role="tabpanel" id="sorties-alpinisme" aria-labelledby="onglet-alpinisme"><div class="defile " data-defile>
+  <div class="defile__piste" role="region" aria-label="Sorties : Alpinisme" tabindex="0">
+<div class="defile__case"><div class="famille-entree"><img src="images/famille-alpinisme.jpg" alt="" width="900" height="593" loading="lazy" decoding="async"><div><strong>Alpinisme</strong><span>9 sorties</span></div></div></div><div class="defile__case"><article class="sortie">
   <h3>Stage « autonomie » à Chamonix</h3>
   <p>École de glace, manips de cordes, relais et sauvetage en crevasse, puis trois jours de courses : mixte, neige ou glace, rocher.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>5 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>débutant à confirmé</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>début juin à mi-septembre</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>5 personnes au plus</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Stage+%C2%AB+autonomie+%C2%BB+%C3%A0+Chamonix">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Stage premier de cordée</h3>
   <p>Neige et mixte de mi-juin à fin juillet, rocher ensuite : coinceurs, rappels, relais, six jours pour apprendre à être autonome.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>6 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>approche du cramponnage, ou 5 sup en second au rocher</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>mi-juin à mi-septembre</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>4 à 5 personnes au plus</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Stage+premier+de+cord%C3%A9e">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Stage « autonomie » neige</h3>
   <p>Trois jours pour gagner en autonomie sur la neige, selon les conditions d'enneigement.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>3 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>initié</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>début juin à mi-août</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>5 personnes au plus</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Stage+%C2%AB+autonomie+%C2%BB+neige">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Stage « autonomie » rocher</h3>
   <p>Des journées qui se passent naturellement en montagne, puis en grandes voies jusqu'en décembre.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>3 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>5+ / 6a</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>mi-juillet à décembre</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 à 4 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Stage+%C2%AB+autonomie+%C2%BB+rocher">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Granit au refuge de l'Envers</h3>
   <p>Les voies de l'Envers des Aiguilles, du 5 au 6, dorloté au refuge, à « manger du granit ».</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>3 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>du 5 au 6</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>juillet et août</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 à 4 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Granit+au+refuge+de+l%27Envers">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Escalade et granit à Chamonix</h3>
   <p>Les itinéraires rocheux de l'Envers des Aiguilles ou des Aiguilles Rouges, selon les conditions et vos souhaits.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>6 jours dont 1 de repos</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>tous niveaux</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>début juin à fin septembre</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 à 5 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Escalade+et+granit+%C3%A0+Chamonix">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Neige et granit à Chamonix</h3>
   <p>Une semaine d'alpinisme qui mêle courses de neige et rocher de granit.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>7 jours dont 1 de repos</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>tous niveaux</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>début juin à fin septembre</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 à 5 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Neige+et+granit+%C3%A0+Chamonix">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Grandes courses</h3>
   <p>Le Linceul, la face nord des Droites, la face sud du Fou, l'éperon Walker, l'intégrale de Peuterey : dites-moi la voie de vos rêves.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>2 à 3 jours, nuit en refuge</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>confirmé à très confirmé</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>mi-juin à fin septembre</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>1 à 2 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Grandes+courses">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Courses à l'engagement</h3>
   <p>Arête des Cosmiques, Petits Charmoz, arête sud du Moine, traversée des Dômes de Miage : presque n'importe quelle course, sur demande.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>1 ou 2 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>selon la course</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>selon la course</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 personnes, jusqu'à 4 ou 5 en rocher facile</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Courses+%C3%A0+l%27engagement">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article></div></div><div class="panneau" role="tabpanel" id="sorties-4000" aria-labelledby="onglet-4000" hidden><div class="panneau__photo"><img src="images/famille-4000.jpg" alt="" width="900" height="1200" loading="lazy" decoding="async"><div><strong>Sommets de 4 000 m</strong><span>9 sorties</span></div></div><div class="sorties"><article class="sortie">
+</article></div><div class="defile__case"><article class="sortie sortie--perso">
+  <span class="sortie__icone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18c3-6 6 2 9-4s5-8 7-8"/></svg></span>
+  <h3>Créer mon propre parcours</h3>
+  <p>Une autre course, d'autres dates, votre groupe : dites-moi votre idée.</p>
+  <a class="bouton" href="contact.html?sujet=guide&amp;precision=Parcours+sur+mesure+%3A+Alpinisme">Faire une demande <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</article></div>
+  </div>
+  <div class="defile__bas">
+    <span class="defile__barre" aria-hidden="true"><span></span></span>
+    <span class="defile__fleches">
+      <button class="defile__fleche" type="button" data-defile-prec aria-label="Faire défiler vers la gauche"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+      <button class="defile__fleche" type="button" data-defile-suiv aria-label="Faire défiler vers la droite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+    </span>
+  </div>
+</div></div><div class="panneau" role="tabpanel" id="sorties-4000" aria-labelledby="onglet-4000" hidden><div class="defile " data-defile>
+  <div class="defile__piste" role="region" aria-label="Sorties : Sommets de 4 000 m" tabindex="0">
+<div class="defile__case"><div class="famille-entree"><img src="images/famille-4000.jpg" alt="" width="900" height="1200" loading="lazy" decoding="async"><div><strong>Sommets de 4 000 m</strong><span>9 sorties</span></div></div></div><div class="defile__case"><article class="sortie">
   <h3>Breithorn (4 165 m)</h3>
   <p>300 m de dénivelé, marche glaciaire : le panorama des 4 000 du Valais, pour un groupe ou une famille.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>1 jour</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>débutant</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>début juin à mi-septembre</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 à 5 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Breithorn+%284+165+m%29">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Allalinhorn (4 027 m)</h3>
   <p>500 m de dénivelé : un premier pas dans la haute montagne, entre crevasses et glaciers imposants.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>1 jour</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>débutant</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>début juin à mi-septembre</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 à 4 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Allalinhorn+%284+027+m%29">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Lagginhorn (4 010 m)</h3>
   <p>900 m de dénivelé, terrain rocheux, neigeux ou mixte selon la période, quelques pas d'escalade.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>1 jour</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>initié</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>début juin à mi-septembre</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 à 3 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Lagginhorn+%284+010+m%29">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Weissmies et Lagginhorn</h3>
   <p>Deux 4 000 en deux jours, 900 m de dénivelé chaque jour, approche facilitée par la télécabine.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>2 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>initié</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>début juin à mi-septembre</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 à 3 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Weissmies+et+Lagginhorn">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Mönch et Jungfrau</h3>
   <p>Le train de la Jungfrau jusqu'à 3 454 m, une nuit en refuge, deux sommets.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>2 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>initié</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>début juin à mi-septembre</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=M%C3%B6nch+et+Jungfrau">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="sortie__recit" href="blog/monch-et-jungfrau.html">Lire le récit</a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Zinalrothorn (4 221 m)</h3>
   <p>Une longue approche par la vallée de Zinal, puis une superbe arête aérienne.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>2 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>confirmé</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>début juillet à mi-septembre</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>1 à 2 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Zinalrothorn+%284+221+m%29">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="sortie__recit" href="blog/zinalrothorn-arete-aerienne.html">Lire le récit</a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Dent Blanche (4 357 m)</h3>
   <p>L'arête sud, rocheuse et neigeuse, au départ de la vallée d'Evolène.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>2 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>confirmé</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>début juillet à mi-septembre</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>1 à 2 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Dent+Blanche+%284+357+m%29">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="sortie__recit" href="blog/dent-blanche-arete-sud.html">Lire le récit</a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Nadelgrat</h3>
   <p>Quatre 4 000 dans la journée, depuis la cabane Bordier.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>2 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>confirmé</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>début juin à juillet</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>1 à 2 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Nadelgrat">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="sortie__recit" href="blog/nadelgrat-quatre-4000.html">Lire le récit</a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Des 4 000 à ski</h3>
   <p>Strahlhorn, Fiescherhorn, Finsteraarhorn, Nordend et pointe Dufour : des sommets bien adaptés au ski de randonnée.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>sur demande</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>pratique initiale et entraînement minimum</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>sur demande</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>sur demande</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Des+4+000+%C3%A0+ski">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article></div></div><div class="panneau" role="tabpanel" id="sorties-ski" aria-labelledby="onglet-ski" hidden><div class="panneau__photo"><img src="images/famille-ski.jpg" alt="" width="1200" height="794" loading="lazy" decoding="async"><div><strong>Ski</strong><span>10 sorties</span></div></div><div class="sorties"><article class="sortie">
+</article></div><div class="defile__case"><article class="sortie sortie--perso">
+  <span class="sortie__icone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18c3-6 6 2 9-4s5-8 7-8"/></svg></span>
+  <h3>Créer mon propre parcours</h3>
+  <p>Une autre course, d'autres dates, votre groupe : dites-moi votre idée.</p>
+  <a class="bouton" href="contact.html?sujet=guide&amp;precision=Parcours+sur+mesure+%3A+Sommets+de+4+000+m">Faire une demande <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</article></div>
+  </div>
+  <div class="defile__bas">
+    <span class="defile__barre" aria-hidden="true"><span></span></span>
+    <span class="defile__fleches">
+      <button class="defile__fleche" type="button" data-defile-prec aria-label="Faire défiler vers la gauche"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+      <button class="defile__fleche" type="button" data-defile-suiv aria-label="Faire défiler vers la droite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+    </span>
+  </div>
+</div></div><div class="panneau" role="tabpanel" id="sorties-ski" aria-labelledby="onglet-ski" hidden><div class="defile " data-defile>
+  <div class="defile__piste" role="region" aria-label="Sorties : Ski" tabindex="0">
+<div class="defile__case"><div class="famille-entree"><img src="images/famille-ski.jpg" alt="" width="1200" height="794" loading="lazy" decoding="async"><div><strong>Ski</strong><span>10 sorties</span></div></div></div><div class="defile__case"><article class="sortie">
   <h3>Vallée Blanche à la journée</h3>
   <p>Entre 3 et 5 heures de descente au milieu des parois de granit et des glaciers du massif du Mont-Blanc.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>1 jour</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>savoir descendre une piste rouge</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>début janvier à mi-mai</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>4 à 6 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Vall%C3%A9e+Blanche+%C3%A0+la+journ%C3%A9e">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Vallée Blanche à la pleine lune</h3>
   <p>La descente à la clarté de la lune, avec un dîner possible au refuge du Requin.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>1 soirée</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>bon skieur</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>début janvier à fin mars</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 à 4 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Vall%C3%A9e+Blanche+%C3%A0+la+pleine+lune">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Ski hors-piste à Chamonix</h3>
   <p>Une semaine de grandes descentes au cœur du massif, au milieu des flèches de granit et des faces nord.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>5 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>bon skieur</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>décembre à fin avril</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 à 6 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Ski+hors-piste+%C3%A0+Chamonix">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Ski hors-piste dans le Beaufortain</h3>
   <p>Une semaine de ski sauvage à Arêches-Beaufort, près de la Pierra Menta, loin des foules.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>5 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>bon skieur</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>janvier à mars</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 à 6 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Ski+hors-piste+dans+le+Beaufortain">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Initiation au ski de pente raide</h3>
   <p>Le virage pédalé sauté dans des couloirs hors-piste, puis un vrai couloir : l'ENSA, le Rectiligne, voire le Glacier Rond.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>2 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>très bon skieur</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>week-ends du 31 décembre au 1<sup>er</sup> mai</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 à 4 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Initiation+au+ski+de+pente+raide">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Week-end de ski de randonnée</h3>
   <p>Deux itinéraires grâce aux remontées de la vallée, ou une nuit en refuge pour le mont Dolent ou l'aiguille d'Argentière.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>2 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>bon skieur</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>janvier à fin mai</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 à 6 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Week-end+de+ski+de+randonn%C3%A9e">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Week-end découverte</h3>
   <p>Deux journées pour découvrir le ski de randonnée et s'ouvrir des espaces vierges.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>2 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>bon skieur</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>janvier à fin mai</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>3 à 6 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Week-end+d%C3%A9couverte">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Week-end sécurité et autonomie</h3>
   <p>Préparer sa course, chercher avec un ARVA, lire la carte, bivouaquer, fabriquer un traîneau de secours.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>2 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>bon skieur</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>janvier à fin mai</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 à 6 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Week-end+s%C3%A9curit%C3%A9+et+autonomie">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Ski de randonnée dans les Écrins</h3>
   <p>Depuis le refuge de l'Alpe de Villar-d'Arène, un sommet différent chaque jour, jusqu'à la Grande Ruine (3 728 m).</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>4 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>bonne condition physique</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>début avril</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 à 5 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Ski+de+randonn%C3%A9e+dans+les+%C3%89crins">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Tour et ascension du Mont-Blanc à ski</h3>
   <p>Un tour sauvage du massif, avec le Mont-Blanc en final après une acclimatation adaptée.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>4 à 7 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>bonne condition physique</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>jusqu'en juin</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 à 6 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Tour+et+ascension+du+Mont-Blanc+%C3%A0+ski">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article></div></div><div class="panneau" role="tabpanel" id="sorties-glace" aria-labelledby="onglet-glace" hidden><div class="panneau__photo"><img src="images/famille-glace.jpg" alt="" width="900" height="1377" loading="lazy" decoding="async"><div><strong>Glace</strong><span>2 sorties</span></div></div><div class="sorties"><article class="sortie">
+</article></div><div class="defile__case"><article class="sortie sortie--perso">
+  <span class="sortie__icone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18c3-6 6 2 9-4s5-8 7-8"/></svg></span>
+  <h3>Créer mon propre parcours</h3>
+  <p>Une autre course, d'autres dates, votre groupe : dites-moi votre idée.</p>
+  <a class="bouton" href="contact.html?sujet=guide&amp;precision=Parcours+sur+mesure+%3A+Ski">Faire une demande <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</article></div>
+  </div>
+  <div class="defile__bas">
+    <span class="defile__barre" aria-hidden="true"><span></span></span>
+    <span class="defile__fleches">
+      <button class="defile__fleche" type="button" data-defile-prec aria-label="Faire défiler vers la gauche"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+      <button class="defile__fleche" type="button" data-defile-suiv aria-label="Faire défiler vers la droite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+    </span>
+  </div>
+</div></div><div class="panneau" role="tabpanel" id="sorties-glace" aria-labelledby="onglet-glace" hidden><div class="defile " data-defile>
+  <div class="defile__piste" role="region" aria-label="Sorties : Glace" tabindex="0">
+<div class="defile__case"><div class="famille-entree"><img src="images/famille-glace.jpg" alt="" width="900" height="1377" loading="lazy" decoding="async"><div><strong>Glace</strong><span>2 sorties</span></div></div></div><div class="defile__case"><article class="sortie">
   <h3>Initiation à la cascade de glace</h3>
   <p>Un site école de la vallée de Chamonix, puis une vraie cascade ou goulotte selon les conditions.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>2 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>débutant</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>début janvier à fin février</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 à 4 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Initiation+%C3%A0+la+cascade+de+glace">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Stage goulottes à Chamonix</h3>
   <p>Les faces nord du bassin d'Argentière, en février comme en avril.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>5 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>de l'initiation au perfectionnement</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>décembre à avril</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>3 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Stage+goulottes+%C3%A0+Chamonix">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article></div></div><div class="panneau" role="tabpanel" id="sorties-escalade" aria-labelledby="onglet-escalade" hidden><div class="panneau__photo"><img src="images/famille-escalade.jpg" alt="" width="900" height="1254" loading="lazy" decoding="async"><div><strong>Escalade</strong><span>8 sorties</span></div></div><div class="sorties"><article class="sortie">
+</article></div><div class="defile__case"><article class="sortie sortie--perso">
+  <span class="sortie__icone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18c3-6 6 2 9-4s5-8 7-8"/></svg></span>
+  <h3>Créer mon propre parcours</h3>
+  <p>Une autre course, d'autres dates, votre groupe : dites-moi votre idée.</p>
+  <a class="bouton" href="contact.html?sujet=guide&amp;precision=Parcours+sur+mesure+%3A+Glace">Faire une demande <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</article></div>
+  </div>
+  <div class="defile__bas">
+    <span class="defile__barre" aria-hidden="true"><span></span></span>
+    <span class="defile__fleches">
+      <button class="defile__fleche" type="button" data-defile-prec aria-label="Faire défiler vers la gauche"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+      <button class="defile__fleche" type="button" data-defile-suiv aria-label="Faire défiler vers la droite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+    </span>
+  </div>
+</div></div><div class="panneau" role="tabpanel" id="sorties-escalade" aria-labelledby="onglet-escalade" hidden><div class="defile " data-defile>
+  <div class="defile__piste" role="region" aria-label="Sorties : Escalade" tabindex="0">
+<div class="defile__case"><div class="famille-entree"><img src="images/famille-escalade.jpg" alt="" width="900" height="1254" loading="lazy" decoding="async"><div><strong>Escalade</strong><span>8 sorties</span></div></div></div><div class="defile__case"><article class="sortie">
   <h3>Du bloc à Bleau</h3>
   <p>L'escalade à Fontainebleau, dans les plus beaux lieux de la forêt : gestuelle, équilibre, parade, technique de pied.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>2 jours au moins</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>tous niveaux</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>automne, hiver hors Noël et février, printemps</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>6 personnes au plus</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Du+bloc+%C3%A0+Bleau">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Bloc à Chamonix</h3>
   <p>Des sites le plus souvent secrets et sauvages : calcaire, gneiss, granite, conglomérat.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>5 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>tous niveaux</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>automne et printemps</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>3 à 8 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Bloc+%C3%A0+Chamonix">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Initiation à l'escalade à Chamonix</h3>
   <p>Des dalles calcaires ludiques, comme au Bargy ou à la Colombière, pour progresser en gestuelle et en sécurité.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>5 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>débutant</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>début juin à fin octobre</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>3 à 8 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Initiation+%C3%A0+l%27escalade+%C3%A0+Chamonix">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Initiation en falaise en Haute-Savoie</h3>
   <p>Les sites écoles les plus sauvages du Mont-Blanc, des Bornes et des Aravis.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>2 ou 5 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>débutant à 6a</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>début mai à fin octobre</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 à 5 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Initiation+en+falaise+en+Haute-Savoie">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Initiation en falaise dans le Sud Vercors</h3>
   <p>Le Claps, Glandasse, Archiane : l'escalade calcaire, avec l'ascension possible du Mont Aiguille.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>2 ou 5 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>débutant à 6a</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>début mai à fin octobre</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 à 5 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Initiation+en+falaise+dans+le+Sud+Vercors">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Week-end grandes voies calcaires</h3>
   <p>Pour devenir autonome vite, puis entreprendre ensemble des parois plus belles encore.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>2 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>4+ / 5 en second, ou 5+ en perfectionnement</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>mai et juin, mi-septembre à fin novembre</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 à 5 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Week-end+grandes+voies+calcaires">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Escalade dans les Préalpes</h3>
   <p>Les Tours d'Areu, le Petit Bargy et le lac Bénit, les Rochers de Leschaux.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>6 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>tous niveaux</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>début juin à fin octobre</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 à 5 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Escalade+dans+les+Pr%C3%A9alpes">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Escalade en Beaufortain</h3>
   <p>Depuis le refuge de Presset : gneiss à la Tête de Lion, conglomérat à la Pierra Menta, calcaire vers l'aiguille de la Nova.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>6 jours dont 1 de repos</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>tous niveaux</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>début juin à fin octobre</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 à 5 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Escalade+en+Beaufortain">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article></div></div><div class="panneau panneau--sans-photo" role="tabpanel" id="sorties-canyon" aria-labelledby="onglet-canyon" hidden><div class="sorties"><article class="sortie">
+</article></div><div class="defile__case"><article class="sortie sortie--perso">
+  <span class="sortie__icone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18c3-6 6 2 9-4s5-8 7-8"/></svg></span>
+  <h3>Créer mon propre parcours</h3>
+  <p>Une autre course, d'autres dates, votre groupe : dites-moi votre idée.</p>
+  <a class="bouton" href="contact.html?sujet=guide&amp;precision=Parcours+sur+mesure+%3A+Escalade">Faire une demande <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</article></div>
+  </div>
+  <div class="defile__bas">
+    <span class="defile__barre" aria-hidden="true"><span></span></span>
+    <span class="defile__fleches">
+      <button class="defile__fleche" type="button" data-defile-prec aria-label="Faire défiler vers la gauche"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+      <button class="defile__fleche" type="button" data-defile-suiv aria-label="Faire défiler vers la droite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+    </span>
+  </div>
+</div></div><div class="panneau" role="tabpanel" id="sorties-canyon" aria-labelledby="onglet-canyon" hidden><div class="defile " data-defile>
+  <div class="defile__piste" role="region" aria-label="Sorties : Canyon et spéléo" tabindex="0">
+<div class="defile__case"><div class="famille-entree famille-entree--sans-photo"><div><strong>Canyon et spéléo</strong><span>4 sorties</span></div></div></div><div class="defile__case"><article class="sortie">
   <h3>Canyoning dans la vallée de Chamonix</h3>
   <p>Torrent de Cœur, torrent de Fer, Marécottes, Giettroz, Barberine : dans les Alpes du Nord, je m'en tiens à ces canyons-là.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>1 journée</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>de l'initiation au perfectionnement</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>juin à septembre</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>4 à 8 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Canyoning+dans+la+vall%C3%A9e+de+Chamonix">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Stage canyon à Chamonix</h3>
   <p>Des canyons creusés dans le calcaire, le granite ou le gneiss, parfois avec le Mont-Blanc en arrière-plan.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>5 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>de l'initiation au perfectionnement</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>juin à septembre</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 à 5 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Stage+canyon+%C3%A0+Chamonix">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Stage canyon dans le Sud Vercors</h3>
   <p>Une eau incroyablement pure, le Rio Sourd, le Léoux, les Archettes ; possible en combinaison avec l'escalade.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>5 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>de l'initiation au perfectionnement</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>juin à septembre</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 à 5 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Stage+canyon+dans+le+Sud+Vercors">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Spéléo glaciaire dans la Mer de Glace</h3>
   <p>Avec le froid de l'automne, explorer les galeries éphémères de la Mer de Glace, avec du matériel glaciaire classique.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>1 jour</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>tous niveaux</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>fin septembre à fin octobre</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>3 à 6 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Sp%C3%A9l%C3%A9o+glaciaire+dans+la+Mer+de+Glace">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article></div></div><div class="panneau" role="tabpanel" id="sorties-voyages" aria-labelledby="onglet-voyages" hidden><div class="panneau__photo"><img src="images/famille-voyages.jpg" alt="" width="900" height="1366" loading="lazy" decoding="async"><div><strong>Voyages</strong><span>3 sorties</span></div></div><div class="sorties"><article class="sortie">
+</article></div><div class="defile__case"><article class="sortie sortie--perso">
+  <span class="sortie__icone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18c3-6 6 2 9-4s5-8 7-8"/></svg></span>
+  <h3>Créer mon propre parcours</h3>
+  <p>Une autre course, d'autres dates, votre groupe : dites-moi votre idée.</p>
+  <a class="bouton" href="contact.html?sujet=guide&amp;precision=Parcours+sur+mesure+%3A+Canyon+et+sp%C3%A9l%C3%A9o">Faire une demande <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</article></div>
+  </div>
+  <div class="defile__bas">
+    <span class="defile__barre" aria-hidden="true"><span></span></span>
+    <span class="defile__fleches">
+      <button class="defile__fleche" type="button" data-defile-prec aria-label="Faire défiler vers la gauche"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+      <button class="defile__fleche" type="button" data-defile-suiv aria-label="Faire défiler vers la droite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+    </span>
+  </div>
+</div></div><div class="panneau" role="tabpanel" id="sorties-voyages" aria-labelledby="onglet-voyages" hidden><div class="defile " data-defile>
+  <div class="defile__piste" role="region" aria-label="Sorties : Voyages" tabindex="0">
+<div class="defile__case"><div class="famille-entree"><img src="images/famille-voyages.jpg" alt="" width="900" height="1366" loading="lazy" decoding="async"><div><strong>Voyages</strong><span>3 sorties</span></div></div></div><div class="defile__case"><article class="sortie">
   <h3>Jordanie : Wadi Rum et Pétra</h3>
   <p>Neuf jours, dont sept dans le Wadi Rum et à Pétra.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>9 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>tous niveaux</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>octobre, novembre, mars et avril</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>5 personnes au plus</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Jordanie+%3A+Wadi+Rum+et+P%C3%A9tra">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Grèce : les Météores</h3>
   <p>De tour en tour au milieu des monastères, du mythique « Pilier des rêves » aux dalles de la face sud.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>8 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>tous niveaux</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>fin avril à fin juin, mi-septembre à mi-octobre</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 à 5 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Gr%C3%A8ce+%3A+les+M%C3%A9t%C3%A9ores">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article>
-<article class="sortie">
+</article></div><div class="defile__case"><article class="sortie">
   <h3>Escalade au Yosemite</h3>
   <p>Deux semaines de grandes voies, après une journée d'évaluation offerte.</p>
   <dl><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd><small>Durée</small>2 semaines</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4"/></svg></dt><dd><small>Niveau</small>6a / 6b en second, voies de plusieurs longueurs</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></dt><dd><small>Période</small>fin septembre à mi-octobre</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.3M18 14.3c2 .8 3 3 3 5.7"/></svg></dt><dd><small>Groupe</small>2 à 5 personnes</dd></div></dl>
   <div class="sortie__bas"><a class="lien-fleche" href="contact.html?sujet=guide&amp;precision=Escalade+au+Yosemite">Demander cette sortie <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</article></div></div>
+</article></div><div class="defile__case"><article class="sortie sortie--perso">
+  <span class="sortie__icone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18c3-6 6 2 9-4s5-8 7-8"/></svg></span>
+  <h3>Créer mon propre parcours</h3>
+  <p>Une autre course, d'autres dates, votre groupe : dites-moi votre idée.</p>
+  <a class="bouton" href="contact.html?sujet=guide&amp;precision=Parcours+sur+mesure+%3A+Voyages">Faire une demande <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</article></div>
+  </div>
+  <div class="defile__bas">
+    <span class="defile__barre" aria-hidden="true"><span></span></span>
+    <span class="defile__fleches">
+      <button class="defile__fleche" type="button" data-defile-prec aria-label="Faire défiler vers la gauche"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+      <button class="defile__fleche" type="button" data-defile-suiv aria-label="Faire défiler vers la droite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+    </span>
+  </div>
+</div></div>
   </div>
 </section>
 
@@ -343,7 +415,7 @@
       <div class="apparait">
         <p class="surtitre surtitre--clair">Le Mont-Blanc</p>
         <h2 id="titre-mb">Fouler sa cime, <em>bien préparé</em></h2>
-        <p>Dans l'imaginaire de tout alpiniste, le Mont-Blanc occupe forcément une place privilégiée. Pour réussir, voici les clefs :</p>
+        <p>Pour réussir, voici les clefs :</p>
         <ul class="cles"><li>acclimatation à l'altitude</li><li>préparation physique</li><li>cramponnage</li><li>météo stable</li><li>bon enneigement</li><li>rythme de marche</li><li>temps de repos</li><li>alimentation adaptée</li></ul>
         <div class="formules"><div class="formule"><strong>Le Mont-Blanc en 2 jours</strong><span>2 jours</span><p>Par l'arête des Bosses ou par les trois Mont-Blanc, si vous vous sentez prêt. Juin à septembre, 1 ou 2 personnes.</p></div><div class="formule"><strong>Stage Mont-Blanc en 3 jours</strong><span>3 jours</span><p>Une journée d'acclimatation, en course ou de refuge en refuge, avant le sommet. Début juin à fin septembre, 2 à 4 personnes.</p></div><div class="formule"><strong>Stage Mont-Blanc en 5 jours</strong><span>5 jours</span><p>Trois jours d'acclimatation et d'école de glace, puis le sommet par les Trois Monts-Blancs ou par le Goûter. Juin à septembre, 2 à 5 personnes.</p></div></div>
         <a class="bouton" href="contact.html?sujet=guide&amp;precision=Le+Mont-Blanc">Préparer mon Mont-Blanc <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -355,9 +427,8 @@
 
 <section class="section" aria-labelledby="titre-commandements">
   <div class="conteneur">
-    <div class="tete-section">
-      <div><p class="surtitre">Mes engagements</p><h2 id="titre-commandements">Mes sept <em>commandements</em></h2></div>
-      <p class="chapeau">Sept règles que je tiens sur chaque sortie, de la Vallée Blanche aux voyages lointains.</p>
+    <div class="tete-section tete-section--seule">
+      <p class="surtitre">Mes engagements</p><h2 id="titre-commandements">Mes sept <em>commandements</em></h2>
     </div>
     <ol class="commandements"><li>La montagne comme une rencontre et un partage</li><li>La volonté de transmettre mon savoir-faire</li><li>S'adapter aux conditions pour être au meilleur endroit</li><li>Privilégier les lieux sauvages</li><li>Limiter le nombre de stagiaires pour votre sécurité</li><li>Fournir le matériel technique adapté à l'efficacité des stages</li><li>Vous héberger dans des lieux conviviaux</li></ol>
   </div>
@@ -377,90 +448,6 @@
   </div>
 </section>
 
-<section class="section section--pierre" id="blog" aria-labelledby="titre-blog">
-  <div class="conteneur">
-    <div class="tete-section">
-      <div><p class="surtitre">Le blog du guide</p><h2 id="titre-blog">Récits <em>de montagne</em></h2></div>
-      <p class="chapeau">Mes courses, mes ouvertures à ski et les sommets que je vous propose, racontés.</p>
-    </div>
-    
-    <div class="grille-articles" data-blog="guide">
-<a class="carte-article carte-article--une apparait" href="blog/descente-glacier-de-la-noire.html">
-  <div class="carte-article__image"><img src="images/noire-1.jpg" alt="" width="1400" height="1050" loading="lazy" decoding="async"><span class="carte-article__etiquette">Récits de montagne</span></div>
-  <div class="carte-article__corps">
-    <h3>Descente à ski du glacier de la Noire</h3>
-    
-    <p>Avec Christophe Bressand en 2010, sur un glacier majeur du massif du Mont-Blanc dont j'ai ouvert plusieurs lignes à ski.</p>
-    <span class="lien-fleche">Lire l'article <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-  </div>
-</a>
-<a class="carte-article apparait" href="blog/face-nord-aiguille-du-tacul.html">
-  <div class="carte-article__image"><img src="images/tacul-1.jpg" alt="" width="1299" height="870" loading="lazy" decoding="async"><span class="carte-article__etiquette">Récits de montagne</span></div>
-  <div class="carte-article__corps">
-    <h3>Face nord de l'aiguille du Tacul à ski</h3>
-    
-    <p>Une ouverture avec Jean Bouchet en 1999 : 500 m de face nord, jusqu'à 55° sur un court passage.</p>
-    <span class="lien-fleche">Lire l'article <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-  </div>
-</a>
-<a class="carte-article apparait" href="blog/petite-aiguille-verte-en-solitaire.html">
-  <div class="carte-article__image"><img src="images/petite-verte.jpg" alt="" width="1064" height="663" loading="lazy" decoding="async"><span class="carte-article__etiquette">Récits de montagne</span></div>
-  <div class="carte-article__corps">
-    <h3>Petite Aiguille Verte, versant ouest, en solitaire</h3>
-    
-    <p>Une descente en solitaire au printemps 2000, par un couloir étroit qui conduit au glacier du Nant-Blanc.</p>
-    <span class="lien-fleche">Lire l'article <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-  </div>
-</a>
-<a class="carte-article apparait" href="blog/nadelgrat-quatre-4000.html">
-  <div class="carte-article__image"><img src="images/nadelgrat.jpg" alt="" width="1100" height="1467" loading="lazy" decoding="async"><span class="carte-article__etiquette">Récits de montagne</span></div>
-  <div class="carte-article__corps">
-    <h3>Nadelgrat : quatre 4 000 dans la journée</h3>
-    
-    <p>Dirruhorn, Hohberghorn, Stecknadelhorn puis Nadelhorn : quatre sommets de plus de 4 000 m enchaînés dans la même journée.</p>
-    <span class="lien-fleche">Lire l'article <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-  </div>
-</a>
-<a class="carte-article apparait" href="blog/dent-blanche-arete-sud.html">
-  <div class="carte-article__image"><img src="images/dent-blanche.jpg" alt="" width="1400" height="1050" loading="lazy" decoding="async"><span class="carte-article__etiquette">Récits de montagne</span></div>
-  <div class="carte-article__corps">
-    <h3>La Dent Blanche (4 357 m) par l'arête sud</h3>
-    
-    <p>Une montagne célèbre qui se mérite : une arête esthétique, rocheuse et neigeuse, au départ de la vallée d'Evolène.</p>
-    <span class="lien-fleche">Lire l'article <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-  </div>
-</a>
-<a class="carte-article apparait" href="blog/zinalrothorn-arete-aerienne.html">
-  <div class="carte-article__image"><img src="images/zinalrothorn-2.jpg" alt="" width="1100" height="1467" loading="lazy" decoding="async"><span class="carte-article__etiquette">Récits de montagne</span></div>
-  <div class="carte-article__corps">
-    <h3>Le Zinalrothorn (4 221 m), une arête aérienne</h3>
-    
-    <p>Dans les Alpes valaisannes, une longue approche par la vallée de Zinal, puis une superbe arête rocheuse.</p>
-    <span class="lien-fleche">Lire l'article <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-  </div>
-</a>
-<a class="carte-article apparait" href="blog/monch-et-jungfrau.html">
-  <div class="carte-article__image"><img src="images/monch-panorama.jpg" alt="" width="1800" height="879" loading="lazy" decoding="async"><span class="carte-article__etiquette">Récits de montagne</span></div>
-  <div class="carte-article__corps">
-    <h3>Mönch (4 099 m) et Jungfrau (4 158 m) en deux jours</h3>
-    
-    <p>Deux 4 000 en deux jours : le train de la Jungfrau jusqu'à 3 454 m, puis une nuit en refuge.</p>
-    <span class="lien-fleche">Lire l'article <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-  </div>
-</a>
-<a class="carte-article apparait" href="blog/shivling-premiere-descente-a-ski.html">
-  <div class="carte-article__image"><img src="images/shivling-face.jpg" alt="" width="1400" height="1399" loading="lazy" decoding="async"><span class="carte-article__etiquette">Récits de montagne</span></div>
-  <div class="carte-article__corps">
-    <h3>Shivling : la première descente à ski</h3>
-    
-    <p>Le « Cervin de l'Himalaya », descendu à ski par sa face sud en mai 2001, à la deuxième tentative.</p>
-    <span class="lien-fleche">Lire l'article <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-  </div>
-</a>
-    </div>
-  </div>
-</section>
-
 <section class="section section--nuit courbes appel" aria-labelledby="titre-appel">
   <div class="conteneur--etroit">
     <p class="surtitre surtitre--clair">Me contacter</p>
@@ -468,7 +455,7 @@
     <p class="chapeau">Dites-moi le sommet, la période et votre niveau : on construit la sortie ensemble.</p>
     <div class="boutons">
       <a class="bouton" href="contact.html?sujet=guide">Me contacter <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <span class="appel__tel">ou par téléphone au 04 50 54 56 66</span>
+      <span class="appel__tel">ou au 06 80 42 58 64</span>
     </div>
   </div>
 </section>
@@ -485,21 +472,22 @@
         <h3>Le site</h3>
         <ul>
           <li><a href="guide.html">Guide de haute montagne</a></li>
-          <li><a href="editions.html">Éditions</a></li>
-          <li><a href="escalade.html">Escalade et topos</a></li>
+          <li><a href="editions.html">Éditions Tupilak</a></li>
+          <li><a href="escalade.html">Topos escalade et ski</a></li>
+          <li><a href="blog.html">Blog</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
       <div>
-        <h3>Le refuge</h3>
+        <h3>Aux Houches</h3>
         <ul>
-          <li><a href="https://boyernathan39000-max.github.io/maquette-les-meandres/" target="_blank" rel="noopener">Gîte d'étape Les Méandres</a></li>
-          <li>28 places, ouvert toute l'année</li>
+          <li><a href="https://boyernathan39000-max.github.io/maquette-les-meandres/" target="_blank" rel="noopener">Mon refuge, le gîte Les Méandres</a></li>
+          <li><a href="https://www.montourdumontblanc.com/fr/" target="_blank" rel="noopener">Réserver votre Tour du Mont-Blanc</a></li>
         </ul>
       </div>
       <div>
         <h3>Coordonnées</h3>
-        <address class="pied__coord">1474 route de Coupeau<br>74310 Les Houches<br>04 50 54 56 66<br>emmanuel.ratouis@wanadoo.fr</address>
+        <address class="pied__coord">1474 route de Coupeau<br>74310 Les Houches<br>Portable : 06 80 42 58 64<br>Fixe : 04 50 54 56 66<br>emmanuel.ratouis@wanadoo.fr</address>
       </div>
     </div>
     <div class="pied__bas">

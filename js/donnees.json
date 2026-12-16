@@ -1,19 +1,19 @@
 {
  "blogs": {
   "guide": {
-   "nom": "Récits de montagne",
+   "nom": "Guide de haute montagne",
    "page": "guide.html",
    "rubrique": "Guide de haute montagne"
   },
   "editions": {
-   "nom": "Carnet d'auteur",
+   "nom": "Éditions Tupilak",
    "page": "editions.html",
-   "rubrique": "Éditions"
+   "rubrique": "Éditions Tupilak"
   },
   "escalade": {
-   "nom": "Topos",
+   "nom": "Topos escalade et ski",
    "page": "escalade.html",
-   "rubrique": "Escalade"
+   "rubrique": "Topos escalade et ski"
   }
  }
 }

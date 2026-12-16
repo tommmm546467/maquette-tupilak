@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Espace auteur (démonstration) · Tupilak</title>
-<meta name="description" content="Démonstration de publication d&#x27;un article sur les blogs du site Tupilak.">
+<meta name="description" content="Démonstration de publication d&#x27;un article sur le blog du site Tupilak.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#16263A">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
@@ -18,9 +18,8 @@
 <header class="entete est-plein" data-entete data-toujours-plein>
   <div class="entete__envelop">
     <a class="logo" href="index.html" aria-label="Tupilak, accueil"><svg viewBox="0 0 40 30" aria-hidden="true"><path d="M2 27 13 8l6 9.5L25 6l13 21"/><path class="logo__corde" d="M21.3 12.4 25 6l3.8 6.6"/><path d="M7.5 27 13 18"/></svg><span class="logo__texte"><span class="logo__nom">Tupilak</span><span class="logo__sous">Emmanuel Ratouis</span></span></a>
-    <nav aria-label="Menu principal"><ul class="menu" id="menu"><li><a href="guide.html">Guide</a></li><li><a href="editions.html">Éditions</a></li><li><a href="escalade.html">Escalade</a></li><li><a href="https://boyernathan39000-max.github.io/maquette-les-meandres/" target="_blank" rel="noopener">Le refuge <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+    <nav aria-label="Menu principal"><ul class="menu" id="menu"><li><a href="guide.html">Guide de haute montagne</a></li><li><a href="editions.html">Éditions Tupilak</a></li><li><a href="escalade.html">Topos escalade et ski</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
     <div class="entete__droite">
-      <span class="entete__tel">04 50 54 56 66</span>
       <a class="bouton entete__appel" href="contact.html">Me contacter</a>
     </div>
     <button class="entete__burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span></button>
@@ -32,7 +31,7 @@
   <div class="conteneur">
     <p class="surtitre">Espace auteur</p>
     <h1>Publier <em>un article</em></h1>
-    <p class="chapeau">Un récit, un billet ou un topo : il apparaît aussitôt en tête du blog de sa page.</p>
+    <p class="chapeau">Un récit, un billet ou un topo : il apparaît aussitôt en tête du blog.</p>
   </div>
 </header>
 <div class="conteneur">
@@ -43,11 +42,11 @@
     <h2>Nouvel article</h2>
     <form novalidate>
       <div class="champs">
-        <div class="champ champ--large"><label for="blog">Page</label>
+        <div class="champ champ--large"><label for="blog">Rubrique du blog</label>
           <select id="blog" name="blog" required>
-            <option value="guide">Guide de haute montagne · Récits de montagne</option>
-            <option value="editions">Éditions · Carnet d'auteur</option>
-            <option value="escalade" selected>Escalade · Topos</option>
+            <option value="guide">Guide de haute montagne</option>
+            <option value="editions">Éditions Tupilak</option>
+            <option value="escalade" selected>Topos escalade et ski</option>
           </select>
         </div>
         <div class="champ champ--large"><label for="titre">Titre</label><input id="titre" name="titre" required placeholder="Par exemple : Bleu Citron, aux Vuardes"></div>
@@ -55,7 +54,7 @@
         <div class="champ champ--large"><label for="texte">Texte <small>(une ligne vide entre deux paragraphes)</small></label><textarea id="texte" name="texte" required></textarea></div>
         <div class="champ champ--large fiche-topo est-visible" data-fiche-topo>
           <div class="champs">
-            <div class="champ"><label for="massif">Massif</label><select id="massif" name="massif"><option>Sud Vercors</option><option>Préalpes du Nord</option><option>Aiguilles Rouges</option><option>Dans le monde</option></select></div>
+            <div class="champ"><label for="massif">Massif</label><select id="massif" name="massif"><option>Ski de pente raide</option><option>Sud Vercors</option><option>Préalpes du Nord</option><option>Aiguilles Rouges</option><option>Dans le monde</option></select></div>
             <div class="champ"><label for="lieu">Lieu</label><input id="lieu" name="lieu"></div>
             <div class="champ"><label for="hauteur">Hauteur</label><input id="hauteur" name="hauteur" placeholder="200 m"></div>
             <div class="champ"><label for="max">Difficulté max</label><input id="max" name="max" placeholder="7a"></div>
@@ -73,8 +72,8 @@
     <div class="message-envoye" role="status" tabindex="-1">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7 12.5l3.5 3.5L17 9"/></svg>
       <h2>Article publié</h2>
-      <p>Il apparaît en tête du blog de sa page.</p>
-      <div class="boutons" style="justify-content:center"><a class="bouton" data-voir-article href="blog/article.html">Voir l'article</a><a class="bouton bouton--contour" data-voir-blog href="escalade.html#blog">Voir le blog</a><button class="bouton bouton--contour" type="button" data-encore>Écrire un autre article</button></div>
+      <p>Il apparaît en tête du blog.</p>
+      <div class="boutons" style="justify-content:center"><a class="bouton" data-voir-article href="blog/article.html">Voir l'article</a><a class="bouton bouton--contour" data-voir-blog href="blog.html">Voir le blog</a><button class="bouton bouton--contour" type="button" data-encore>Écrire un autre article</button></div>
     </div>
   </div>
   <div class="coordonnees">
@@ -85,7 +84,7 @@
     <div class="bloc-coord">
       <h2>Ce que fera l'application</h2>
       <ul class="liste-points" style="margin:0">
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Publier sur les trois blogs, depuis un ordinateur ou un téléphone.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Publier sur le blog, dans ses trois rubriques, depuis un ordinateur ou un téléphone.</span></li>
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Ajouter plusieurs photos et la fiche d'une voie.</span></li>
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Modifier ou retirer un article à tout moment.</span></li>
       </ul>
@@ -105,21 +104,22 @@
         <h3>Le site</h3>
         <ul>
           <li><a href="guide.html">Guide de haute montagne</a></li>
-          <li><a href="editions.html">Éditions</a></li>
-          <li><a href="escalade.html">Escalade et topos</a></li>
+          <li><a href="editions.html">Éditions Tupilak</a></li>
+          <li><a href="escalade.html">Topos escalade et ski</a></li>
+          <li><a href="blog.html">Blog</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
       <div>
-        <h3>Le refuge</h3>
+        <h3>Aux Houches</h3>
         <ul>
-          <li><a href="https://boyernathan39000-max.github.io/maquette-les-meandres/" target="_blank" rel="noopener">Gîte d'étape Les Méandres</a></li>
-          <li>28 places, ouvert toute l'année</li>
+          <li><a href="https://boyernathan39000-max.github.io/maquette-les-meandres/" target="_blank" rel="noopener">Mon refuge, le gîte Les Méandres</a></li>
+          <li><a href="https://www.montourdumontblanc.com/fr/" target="_blank" rel="noopener">Réserver votre Tour du Mont-Blanc</a></li>
         </ul>
       </div>
       <div>
         <h3>Coordonnées</h3>
-        <address class="pied__coord">1474 route de Coupeau<br>74310 Les Houches<br>04 50 54 56 66<br>emmanuel.ratouis@wanadoo.fr</address>
+        <address class="pied__coord">1474 route de Coupeau<br>74310 Les Houches<br>Portable : 06 80 42 58 64<br>Fixe : 04 50 54 56 66<br>emmanuel.ratouis@wanadoo.fr</address>
       </div>
     </div>
     <div class="pied__bas">

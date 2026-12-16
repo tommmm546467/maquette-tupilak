@@ -1,6 +1,6 @@
 /* Tupilak : comportements du site (maquette OBT Agency, décembre 2026).
-   En-tête, menu mobile, diaporama de l'accueil, onglets des sorties, fenêtres des livres,
-   visionneuse des photos, filtres des topos, formulaire de contact,
+   En-tête, menu mobile, diaporama de l'accueil, onglets des sorties, rubans qui défilent,
+   visionneuse des photos, filtres du blog et des topos, formulaire de contact,
    et démonstration de l'espace auteur (articles enregistrés dans le navigateur). */
 (function () {
   "use strict";
@@ -10,10 +10,11 @@
   var reduit = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var NB = " ", NNB = " ";
   var MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+  // un seul blog en trois rubriques (retouche de Tom du 16/12)
   var BLOGS = {
-    guide: { nom: "Récits de montagne", page: "guide.html", rubrique: "Guide de haute montagne", contact: "guide" },
-    editions: { nom: "Carnet d'auteur", page: "editions.html", rubrique: "Éditions", contact: "edition" },
-    escalade: { nom: "Topos", page: "escalade.html", rubrique: "Escalade", contact: "escalade" }
+    guide: { nom: "Guide de haute montagne", page: "guide.html", contact: "guide" },
+    editions: { nom: "Éditions Tupilak", page: "editions.html", contact: "edition" },
+    escalade: { nom: "Topos escalade et ski", page: "escalade.html", contact: "escalade" }
   };
   var CLE = "tupilak.articles";
 
@@ -66,7 +67,7 @@
     });
     toutes(".menu a, .entete__appel").forEach(function (a) { a.addEventListener("click", fermerMenu); });
     doc.addEventListener("keydown", function (e) { if (e.key === "Escape") fermerMenu(); });
-    window.addEventListener("resize", function () { if (window.innerWidth > 980) fermerMenu(); });
+    window.addEventListener("resize", function () { if (window.innerWidth > 1080) fermerMenu(); });
   }
 
   /* ------------------------------------------------ diaporama de l'accueil */
@@ -149,6 +150,8 @@
         o.tabIndex = s ? 0 : -1;
         doc.getElementById(o.getAttribute("aria-controls")).hidden = !s;
       });
+      var panneau = doc.getElementById(t.getAttribute("aria-controls"));
+      toutes("[data-defile]", panneau).forEach(function (d) { if (d.majDefile) d.majDefile(true); });
       if (focus) t.focus();
     };
     onglets.forEach(function (o, k) {
@@ -164,18 +167,47 @@
     onglets.forEach(function (o) { if (o.getAttribute("aria-controls") === cible) { choisir(o); } });
   });
 
-  /* ------------------------------------------------ fenêtres (livres) et visionneuse */
+  /* ------------------------------------------------ rubans qui défilent de gauche à droite */
+  toutes("[data-defile]").forEach(function (d) {
+    var piste = d.querySelector(".defile__piste");
+    var prec = d.querySelector("[data-defile-prec]"), suiv = d.querySelector("[data-defile-suiv]");
+    var barre = d.querySelector(".defile__barre span");
+    var pas = function () {
+      var c = piste.querySelector(".defile__case");
+      if (!c) return piste.clientWidth;
+      var g = parseFloat(getComputedStyle(piste).columnGap) || 0;
+      // on avance d'autant de cases entières qu'il en tient à l'écran, au moins une
+      return Math.max(1, Math.floor((piste.clientWidth + g) / (c.offsetWidth + g))) * (c.offsetWidth + g);
+    };
+    var maj = function (debut) {
+      if (debut === true) piste.scrollLeft = 0;
+      var max = piste.scrollWidth - piste.clientWidth;
+      prec.disabled = piste.scrollLeft <= 8;
+      suiv.disabled = piste.scrollLeft >= max - 8;
+      d.classList.toggle("defile--plein", max <= 2);
+      var vu = piste.scrollWidth ? piste.clientWidth / piste.scrollWidth : 1;
+      barre.style.setProperty("--vu", Math.min(100, vu * 100) + "%");
+      barre.style.setProperty("--pos", (max > 0 ? (piste.scrollLeft / max) * (1 - vu) * 100 : 0) + "%");
+    };
+    d.majDefile = maj;
+    prec.addEventListener("click", function () { piste.scrollBy({ left: -pas(), behavior: reduit ? "auto" : "smooth" }); });
+    suiv.addEventListener("click", function () { piste.scrollBy({ left: pas(), behavior: reduit ? "auto" : "smooth" }); });
+    piste.addEventListener("scroll", function () { maj(); }, { passive: true });
+    piste.addEventListener("keydown", function (e) {
+      if (e.target !== piste) return;
+      if (e.key === "ArrowRight") { e.preventDefault(); suiv.click(); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); prec.click(); }
+    });
+    window.addEventListener("resize", function () { maj(); });
+    maj();
+  });
+
+  /* ------------------------------------------------ visionneuse des photos */
   function ouvrir(d) { if (typeof d.showModal === "function") d.showModal(); else d.setAttribute("open", ""); }
   function fermer(d) { if (typeof d.close === "function") d.close(); else d.removeAttribute("open"); }
   toutes("dialog").forEach(function (d) {
     d.addEventListener("click", function (e) { if (e.target === d) fermer(d); });
     toutes("[data-fermer]", d).forEach(function (b) { b.addEventListener("click", function () { fermer(d); }); });
-  });
-  toutes("[data-livre]").forEach(function (b) {
-    b.addEventListener("click", function () {
-      var d = doc.getElementById("livre-" + b.getAttribute("data-livre"));
-      if (d) ouvrir(d);
-    });
   });
 
   var visionneuse = doc.querySelector(".visionneuse");
@@ -210,12 +242,13 @@
   function carteLocale(a) {
     var fiche = "";
     if (a.blog === "escalade" && a.fiche) {
-      var morceaux = a.fiche.filter(function (f) { return f[0] === "Hauteur" || f[0] === "Difficulté max"; });
+      var morceaux = a.fiche.filter(function (f) { return f[0] === "Hauteur" || f[0] === "Difficulté max"; }).slice(0, 2);
       if (morceaux.length) fiche = '<ul class="carte-article__fiche">' + morceaux.map(function (f) { return "<li>" + esc(typo(f[1])) + "</li>"; }).join("") + "</ul>";
     }
-    var etiquette = a.blog === "escalade" && a.massif ? a.massif : BLOGS[a.blog].nom;
+    // sur la page des topos l'étiquette donne le massif, ailleurs la rubrique
+    var etiquette = a.massif && doc.querySelector('[data-filtre-sur="massif"]') ? a.massif : BLOGS[a.blog].nom;
     return '<a class="carte-article est-vu" data-local href="' + racine + "blog/article.html?id=" + encodeURIComponent(a.id) + '"' +
-      (a.blog === "escalade" ? ' data-massif="' + esc(a.massif || "") + '"' : "") + ">" +
+      ' data-rubrique="' + esc(a.blog) + '"' + (a.massif ? ' data-massif="' + esc(a.massif) + '"' : "") + ">" +
       '<div class="carte-article__image"><img src="' + esc(srcImage(a)) + '" alt="" loading="lazy">' +
       '<span class="carte-article__etiquette">' + esc(etiquette) + "</span>" +
       '<span class="carte-article__nouveau">Nouveau</span></div>' +
@@ -226,7 +259,7 @@
   var locaux = lireArticles().slice().sort(function (x, y) { return x.cree - y.cree; });
   toutes("[data-blog]").forEach(function (grille) {
     var b = grille.getAttribute("data-blog");
-    locaux.filter(function (a) { return a.blog === b; }).forEach(function (a) {
+    locaux.filter(function (a) { return b === "tous" || a.blog === b; }).forEach(function (a) {
       grille.insertAdjacentHTML("afterbegin", carteLocale(a));
     });
   });
@@ -238,18 +271,45 @@
     if (cartes.length > 3) cartes[cartes.length - 1].remove();
   }
 
-  /* ------------------------------------------------ filtres des topos */
+  /* ------------------------------------------------ filtres du blog (par rubrique) et des topos (par massif) */
+  // sur trois colonnes, des cartes « à la une » sur deux colonnes complètent les rangées (même règle que construire.py)
+  function alaUne(grille) {
+    var vues = toutes(".carte-article", grille).filter(function (c) { return !c.hidden; });
+    var n = vues.length, reste = n % 3;
+    toutes(".carte-article", grille).forEach(function (c) { c.classList.remove("carte-article--une"); });
+    if (reste === 2 && n) vues[0].classList.add("carte-article--une");
+    if (reste === 1 && n > 3) { vues[0].classList.add("carte-article--une"); vues[n - 1].classList.add("carte-article--une"); }
+  }
   toutes(".filtres").forEach(function (barreFiltres) {
     var section = barreFiltres.parentElement;
+    var cle = "data-" + (barreFiltres.getAttribute("data-filtre-sur") || "massif");
+    var grille = section.querySelector(".grille-articles");
+    var appliquer = function (b) {
+      var m = b.getAttribute("data-filtre");
+      toutes("[data-filtre]", barreFiltres).forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+      toutes(".carte-article", section).forEach(function (c) {
+        c.hidden = !!m && c.getAttribute(cle) !== m;
+      });
+      // les articles ajoutés dans ce navigateur comptent aussi
+      toutes("[data-filtre]", barreFiltres).forEach(function (x) {
+        var v = x.getAttribute("data-filtre"), nb = x.querySelector(".filtre__nombre");
+        if (nb) nb.textContent = toutes(".carte-article", section).filter(function (c) { return !v || c.getAttribute(cle) === v; }).length;
+      });
+      if (grille) alaUne(grille);
+    };
     toutes("[data-filtre]", barreFiltres).forEach(function (b) {
       b.addEventListener("click", function () {
-        var m = b.getAttribute("data-filtre");
-        toutes("[data-filtre]", barreFiltres).forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
-        toutes(".carte-article", section).forEach(function (c) {
-          c.hidden = !!m && c.getAttribute("data-massif") !== m;
-        });
+        appliquer(b);
+        if (cle === "data-rubrique" && window.history && history.replaceState) {
+          var v = b.getAttribute("data-filtre");
+          history.replaceState(null, "", location.pathname + (v ? "?rubrique=" + v : "") + location.hash);
+        }
       });
     });
+    // blog.html?rubrique=guide ouvre le blog sur une rubrique (lien des fils d'Ariane)
+    var voulu = new URLSearchParams(location.search).get("rubrique");
+    var depart = toutes("[data-filtre]", barreFiltres).filter(function (x) { return cle === "data-rubrique" && voulu && x.getAttribute("data-filtre") === voulu; })[0];
+    appliquer(depart || barreFiltres.querySelector('[data-filtre=""]'));
   });
 
   /* ------------------------------------------------ page d'un article du navigateur */
@@ -263,9 +323,9 @@
       doc.title = a.titre + " · " + blog.nom + " · Tupilak";
       q("[data-local-titre]").textContent = typo(a.titre);
       q("[data-local-ariane]").textContent = a.titre;
-      q("[data-local-rubrique]").textContent = blog.rubrique;
-      q("[data-local-rubrique]").setAttribute("href", racine + blog.page + "#blog");
-      q("[data-local-blog]").textContent = a.blog === "escalade" && a.massif ? a.massif : blog.nom;
+      q("[data-local-rubrique]").textContent = blog.nom;
+      q("[data-local-rubrique]").setAttribute("href", racine + "blog.html?rubrique=" + a.blog);
+      q("[data-local-blog]").textContent = a.massif || blog.nom;
       q("[data-local-date]").textContent = "Publié le " + dateFr(a.date);
       q("[data-local-resume]").textContent = typo(a.resume);
       var bloc = q("[data-local-image]");
@@ -283,8 +343,8 @@
       }).join("");
       fiche.querySelector(".bouton").setAttribute("href", racine + "contact.html?sujet=" + blog.contact + "&precision=" + encodeURIComponent(a.titre));
       var retour = q("[data-local-retour]");
-      retour.setAttribute("href", racine + blog.page + "#blog");
-      retour.querySelector("strong").textContent = "Tous les articles : " + blog.nom;
+      retour.setAttribute("href", racine + "blog.html?rubrique=" + a.blog);
+      retour.querySelector("strong").textContent = "Le blog : " + blog.nom;
     }
   }
 
@@ -404,7 +464,7 @@
         ecrireArticles(liste);
       }
       auteur.querySelector("[data-voir-article]").setAttribute("href", "blog/article.html?id=" + encodeURIComponent(art.id));
-      auteur.querySelector("[data-voir-blog]").setAttribute("href", BLOGS[art.blog].page + "#blog");
+      auteur.querySelector("[data-voir-blog]").setAttribute("href", "blog.html?rubrique=" + art.blog);
       auteur.classList.add("est-envoye");
       auteur.querySelector(".message-envoye").focus();
       majListe();
