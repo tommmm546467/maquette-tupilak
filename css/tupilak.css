@@ -651,6 +651,8 @@ sup { font-size: .62em; line-height: 0; vertical-align: .55em; }
 .voie__image::after { content: ""; position: absolute; inset: 45% 0 0; background: linear-gradient(180deg, transparent, rgba(15,28,44,.62)); pointer-events: none; }
 .voie__typo { position: absolute; inset: 0; display: grid; place-items: center; color: #fff; font: 500 32px/1 var(--f-titre); background: var(--nuit) url("../images/courbes-clair.svg") center / cover no-repeat; }
 .voie__rang { position: absolute; left: 18px; bottom: 12px; z-index: 1; font: 500 italic 46px/1 var(--f-titre); color: #fff; }
+/* le degré de l'italique se colle au chiffre (pente des ouvertures à ski) */
+.voie__degre { margin-left: -.14em; }
 .voie__prefere { position: absolute; right: 14px; top: 14px; z-index: 1; padding: 6px 10px; border-radius: 6px; background: var(--corde); color: #fff; font: 600 11.5px/1 var(--f-texte); letter-spacing: .12em; text-transform: uppercase; }
 .voie__corps { padding: 22px 22px 20px; display: flex; flex-direction: column; flex: 1; }
 .voie h3 { font-size: 23px; margin: 0 0 4px; }
