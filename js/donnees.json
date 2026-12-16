@@ -1,0 +1,19 @@
+{
+ "blogs": {
+  "guide": {
+   "nom": "Récits de montagne",
+   "page": "guide.html",
+   "rubrique": "Guide de haute montagne"
+  },
+  "editions": {
+   "nom": "Carnet d'auteur",
+   "page": "editions.html",
+   "rubrique": "Éditions"
+  },
+  "escalade": {
+   "nom": "Topos",
+   "page": "escalade.html",
+   "rubrique": "Escalade"
+  }
+ }
+}
