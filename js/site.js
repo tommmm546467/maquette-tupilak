@@ -79,7 +79,8 @@
     var num = barre.querySelector("[data-diapo-num]");
     var legende = barre.querySelector(".diapo__legende");
     var heros = diapo.parentElement;
-    var DUREE = 6000, courant = 0, minuteur = null, debut = 0, reste = DUREE, enPause = false;
+    /* 4 s par photo (Tom, 17/12/2026 : « un peu plus vite » ; 6 s avant) */
+    var DUREE = 4000, courant = 0, minuteur = null, debut = 0, reste = DUREE, enPause = false;
     barre.style.setProperty("--duree", DUREE / 1000 + "s");
 
     var montrer = function (n) {

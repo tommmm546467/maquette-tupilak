@@ -174,10 +174,10 @@ sup { font-size: .62em; line-height: 0; vertical-align: .55em; }
 
 /* diaporama de l'accueil */
 .diapo { position: absolute; inset: 0; z-index: -2; }
-.diapo__vue { position: absolute; inset: 0; margin: 0; opacity: 0; transition: opacity 1.4s ease; }
+.diapo__vue { position: absolute; inset: 0; margin: 0; opacity: 0; transition: opacity 1s ease; }
 .diapo__vue img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.08); }
 .diapo__vue.est-active { opacity: 1; }
-.diapo__vue.est-active img { animation: zoom-lent 8s ease-out forwards; }
+.diapo__vue.est-active img { animation: zoom-lent 5.5s ease-out forwards; }
 @keyframes zoom-lent { from { transform: scale(1.08); } to { transform: scale(1); } }
 .diapo__barre {
   position: absolute; z-index: 3; left: 0; right: 0; bottom: clamp(104px, 14vh, 128px);
@@ -193,7 +193,7 @@ sup { font-size: .62em; line-height: 0; vertical-align: .55em; }
 .diapo__piste::before { right: 0; background: rgba(255,255,255,.3); }
 .diapo__piste::after { width: 0; background: #fff; }
 .diapo__piste.est-vue::after { width: 100%; }
-.diapo__piste.est-active::after { animation: remplir var(--duree, 6s) linear forwards; }
+.diapo__piste.est-active::after { animation: remplir var(--duree, 4s) linear forwards; }
 .diapo.est-en-pause ~ .diapo__barre .diapo__piste.est-active::after,
 .diapo__barre.est-en-pause .diapo__piste.est-active::after { animation-play-state: paused; }
 @keyframes remplir { from { width: 0; } to { width: 100%; } }
