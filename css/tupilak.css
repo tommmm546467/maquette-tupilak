@@ -661,6 +661,39 @@ sup { font-size: .62em; line-height: 0; vertical-align: .55em; }
 .voie__cotes li { font: 600 13px/1 var(--f-texte); padding: 7px 10px; border-radius: 6px; background: var(--neige); color: var(--nuit); font-variant-numeric: tabular-nums; }
 .voie__cotes span { font-weight: 400; color: var(--texte-doux); }
 .voie__avec { font-size: 14px; line-height: 1.5; margin: 0 0 16px; }
+/* ses remarques sur les cartes des rubans (ses mots, en italique) */
+.voie__mot { font: italic 400 16px/1.45 var(--f-titre); color: var(--nuit); margin: 0 0 12px; }
+/* sa réserve sous le titre des ouvertures à ski */
+.mot-ouvreur { max-width: 780px; margin: 18px 0 0; font: italic 400 clamp(18px, 1.5vw, 21px)/1.5 var(--f-titre); color: var(--texte-doux); }
+
+/* ses textes de tupilak.com (retouche de Tom du 17/12) : un récit en colonne de lecture, une colonne d'images à côté */
+.recit { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(40px, 6vw, 104px); align-items: start; }
+.recit__cote { position: sticky; top: calc(var(--entete) + 36px); }
+.recit__texte { max-width: 700px; }
+.recit__texte h2 { margin: 0 0 clamp(26px, 3vw, 40px); }
+.recit__texte h3 { font: 600 13px/1.3 var(--f-texte); letter-spacing: .16em; text-transform: uppercase; color: var(--corde); margin: 46px 0 16px; display: flex; align-items: center; gap: 14px; }
+.recit__texte h3::after { content: ""; flex: 1; height: 1px; background: var(--ligne); }
+.recit__texte h2 + h3 { margin-top: 0; }
+.recit__texte p { font-size: 17.5px; line-height: 1.78; color: var(--texte); margin: 0 0 18px; }
+.recit__texte p.lettrine::first-letter { float: left; font: 500 4.3em/.8 var(--f-titre); color: var(--corde); margin: .08em .12em 0 0; }
+.recit__texte p.recit__exergue { margin: 42px 0; padding: 4px 0 4px 26px; border-left: 2px solid var(--corde); font: italic 400 clamp(24px, 2.3vw, 31px)/1.38 var(--f-titre); color: var(--nuit); }
+.recit__texte p.recit__signature { font: italic 500 clamp(28px, 2.6vw, 34px)/1 var(--f-titre); color: var(--nuit); margin: 30px 0 0; }
+.recit__mosaique { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding-bottom: 48px; }
+.recit__mosaique figure { margin: 0; }
+.recit__mosaique figure:nth-child(even) { transform: translateY(48px); }
+.recit__mosaique img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--rayon); box-shadow: var(--ombre-douce); }
+.auteur-carte { background: var(--blanc); border: 1px solid var(--ligne); border-radius: var(--rayon); padding: clamp(26px, 2.6vw, 36px); box-shadow: var(--ombre-douce); }
+.auteur-carte__tete { display: flex; align-items: center; gap: 18px; margin-bottom: 22px; }
+.auteur-carte__tete p { margin: 0; display: grid; gap: 4px; }
+.auteur-carte__tete strong { font: 500 25px/1.15 var(--f-titre); color: var(--nuit); }
+.auteur-carte__tete span:not(.auteur-carte__portrait) { font: 500 12px/1.4 var(--f-texte); letter-spacing: .14em; text-transform: uppercase; color: var(--texte-doux); }
+.auteur-carte__portrait { flex: none; width: 96px; height: 96px; border-radius: 50%; overflow: hidden; border: 4px solid var(--neige); box-shadow: var(--ombre-douce); background: var(--pierre); }
+.auteur-carte__portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.auteur-carte > p { font-size: 15.5px; line-height: 1.72; color: var(--texte-doux); margin: 0; }
+.auteur-carte__livre { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 18px; align-items: center; margin: 26px 0 0; padding-top: 24px; border-top: 1px solid var(--ligne); }
+.auteur-carte__livre img { width: 100%; border-radius: 4px; box-shadow: 0 14px 24px -14px rgba(15,28,44,.6); }
+.auteur-carte__livre figcaption { font: italic 400 16.5px/1.45 var(--f-titre); color: var(--nuit); }
+.auteur-carte__livre figcaption strong { font-weight: 600; }
 .voie .lien-fleche { margin-top: auto; }
 .voie__credit { display: block; margin-top: 12px; font-size: 11.5px; line-height: 1.4; color: var(--texte-doux); }
 .voie__credit a { color: inherit; }
@@ -713,6 +746,16 @@ sup { font-size: .62em; line-height: 0; vertical-align: .55em; }
   body.menu-bloque { overflow: hidden; }
 }
 @media (max-width: 980px) {
+  /* une colonne : le titre d'abord, puis la carte de l'auteur, puis le texte ; les photos des topos à la fin */
+  .recit { display: flex; flex-direction: column; gap: 0; }
+  .recit__texte { display: contents; }
+  .recit > * , .recit__texte > * { max-width: 700px; }
+  .recit .surtitre { order: -3; }
+  .recit h2 { order: -2; }
+  .recit__cote { position: static; order: -1; margin-bottom: 36px; }
+  .recit--photos .recit__cote { order: 10; margin: 30px 0 0; }
+  .recit__mosaique { grid-template-columns: repeat(4, 1fr); gap: 12px; padding-bottom: 0; }
+  .recit__mosaique figure:nth-child(even) { transform: none; }
   :root { --entete: 72px; }
 
   .tete-section { grid-template-columns: 1fr; align-items: start; }
@@ -747,6 +790,8 @@ sup { font-size: .62em; line-height: 0; vertical-align: .55em; }
   .grande-citation cite { letter-spacing: .04em; text-transform: none; font-size: 14px; }
 }
 @media (max-width: 640px) {
+  .recit__mosaique { grid-template-columns: 1fr 1fr; }
+  .recit__texte p { font-size: 16.5px; }
   body { font-size: 16.5px; }
   :root { --large: calc(100% - 36px); --moyen: calc(100% - 36px); --etroit: calc(100% - 36px); }
   .logo__nom { font-size: 24px; }
